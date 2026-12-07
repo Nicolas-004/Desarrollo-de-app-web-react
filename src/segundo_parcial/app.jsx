@@ -1,15 +1,15 @@
 import React from 'react';
-import Navbar from './components/Navbar';
-import Perfil from './components/Perfil';
-import SobreMi from './components/SobreMi';
-import Formacion from './components/Formacion';
-import Habilidades from './components/Habilidades';
+import Navbar from './components/navbar';
+import Perfil from './components/perfil';
+import SobreMi from './components/sobremi';
+import Formacion from './components/formacion';
+import Habilidades from './components/habilidades';
 import Contacto from './components/Contacto';
-import Footer from './components/Footer';
+import Footer from './components/footer';
 
 function App() {
   return (
-    <div className="container-fluid p-0 overflow-hidden bg-light">
+    <div className="container-fluid p-0 overflow-hidden">
       <div className="row g-0">
         <div className="col-12">
           <Navbar />
