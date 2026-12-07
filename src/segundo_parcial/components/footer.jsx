@@ -2,29 +2,41 @@ import React from 'react';
 
 export default function Footer() {
   return (
-    <footer id="footer" className="bg-dark text-white py-5 px-3 w-100 border-top border-warning">
+    <footer
+      id="footer"
+      className="text-white py-5 px-3"
+      style={{ backgroundColor: '#0f172a', borderTop: '1px solid rgba(255,255,255,0.08)' }}
+    >
       <div className="container">
         <div className="row g-4 align-items-center text-center text-md-start">
           <div className="col-12 col-md-6">
-            <h4 className="text-warning fw-bold mb-2">Alex Mercer — Hoja de Vida</h4>
-            <p className="text-secondary mb-0">
-              Desarrollado para la evaluación práctica del Segundo Parcial de Desarrollo Web.
+            <h5 className="fw-bold text-white mb-2">Delio Nicolás Arcila Pérez</h5>
+            <p className="text-light opacity-75 small mb-0">
+              Ingeniería de Sistemas — Universidad Francisco de Paula Santander Ocaña
             </p>
           </div>
+
           <div className="col-12 col-md-6 text-center text-md-end">
-            <div className="d-flex justify-content-center justify-content-md-end gap-3 mb-2 fs-3">
-              <a href="https://github.com" target="_blank" rel="noreferrer" className="text-white">
+            <div className="d-flex justify-content-center justify-content-md-end gap-3 mb-3 fs-4">
+              <a
+                href="https://github.com/Nicolas-004"
+                target="_blank"
+                rel="noreferrer"
+                className="text-light opacity-75"
+                aria-label="GitHub"
+              >
                 <i className="bi bi-github"></i>
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="text-primary">
-                <i className="bi bi-linkedin"></i>
-              </a>
-              <a href="mailto:alex.mercer@email.com" className="text-warning">
+              <a
+                href="mailto:dnarcilap@ufpso.edu.co"
+                className="text-info"
+                aria-label="Correo"
+              >
                 <i className="bi bi-envelope-fill"></i>
               </a>
             </div>
-            <p className="small text-secondary mb-0">
-              © 2026 - Todos los derechos reservados | React & Bootstrap
+            <p className="small text-light opacity-50 mb-0">
+              © 2026 Delio Nicolás Arcila Pérez · Desarrollado con React & Bootstrap
             </p>
           </div>
         </div>
