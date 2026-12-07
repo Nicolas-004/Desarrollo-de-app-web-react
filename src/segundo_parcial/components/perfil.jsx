@@ -15,7 +15,7 @@ export default function Perfil() {
           <div className="col-12 col-lg-4 text-center">
             <div className="position-relative d-inline-block">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80"
+                src="/foto-traje.jpeg"
                 alt="Delio Nicolás Arcila Pérez"
                 className="img-fluid rounded-circle shadow-lg"
                 style={{
